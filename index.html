@@ -33,7 +33,20 @@ input{width:100%;padding:14px;border-radius:12px;border:2px solid #d8c69f;backgr
 .count{margin:24px 0 8px;color:#f5dfb8}.countgrid{display:flex;justify-content:center;gap:8px}.unit{min-width:62px;padding:9px 5px;border:1px solid #f8e6bd55;border-radius:12px;background:#ffffff09}.unit b{display:block;font:25px Arial}.unit small{font:10px Arial;letter-spacing:1px}
 .footer{font-size:24px;font-style:italic;margin:24px 0 4px}.heart{font-size:28px;color:#f8e6bd}
 @media(max-width:390px){main{padding:28px 15px}.intro{font-size:16px}.unit{min-width:55px}}
-</style></head>
+</style>
+<style id="visual-refresh">
+/* Atualização visual de alto contraste para destacar estrelas e nome */
+body{background:radial-gradient(ellipse at 50% 8%,#31518b 0%,#142d5e 38%,#071638 72%,#03091b 100%)!important}
+main{border:2px solid #f8e6bd!important;box-shadow:0 0 0 5px #f8e6bd18,0 0 48px #c8dfff55,inset 0 0 45px #f8e6bd16!important}
+main:before{content:"✦       ✧        ✦       ✧       ✦";display:block;color:#fff0ce;letter-spacing:10px;font:20px Georgia,serif;text-shadow:0 0 10px #fff,0 0 22px #f8e6bd;margin:0 0 12px;animation:starPulse 2.6s ease-in-out infinite}
+main:after{content:"✧       ✦        ✧       ✦       ✧";display:block;color:#fff0ce;letter-spacing:10px;font:20px Georgia,serif;text-shadow:0 0 10px #fff,0 0 22px #f8e6bd;margin:18px 0 0;animation:starPulse 3s ease-in-out infinite reverse}
+@keyframes starPulse{0%,100%{opacity:.45}50%{opacity:1}}
+h1{font-family:"Great Vibes","Snell Roundhand","Apple Chancery",cursive!important;font-size:clamp(104px,27vw,150px)!important;line-height:1.12!important;font-weight:400!important;font-style:normal!important;color:#fff8e9!important;text-shadow:0 0 2px #fff,0 0 8px #fff,0 0 18px #f8e6bd,0 0 36px #f8e6bd,0 4px 1px #8e754d!important;margin:8px 0 18px!important}
+.name-flourish{font-size:34px!important;letter-spacing:16px!important;color:#ffe9b9!important;text-shadow:0 0 8px #fff,0 0 22px #f8e6bd!important;margin:-10px 0 24px!important}
+.starfield .spark{font-size:clamp(23px,6vw,34px)!important;color:#fff9e8!important;text-shadow:0 0 6px white,0 0 18px #f8e6bd,0 0 30px #f8e6bd!important}
+.eyebrow{letter-spacing:4px!important;color:#ffe8bd!important}
+</style>
+</head>
 <body><main>
 <div class="starfield" aria-hidden="true"><span class="spark">✦</span><span class="spark">✧</span><span class="spark">✦</span><span class="spark">✧</span><span class="spark">✦</span><span class="spark">✧</span><span class="spark">✦</span><span class="spark">✧</span></div>
 <div class="crown">♕</div><div class="eyebrow">Uma noite para guardar no coração</div>
