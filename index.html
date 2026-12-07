@@ -14,9 +14,13 @@ body:after{content:"";position:fixed;inset:0;pointer-events:none;background-imag
 main{position:relative;z-index:1;overflow:hidden;max-width:560px;margin:auto;padding:34px 22px 28px;text-align:center;border:1px solid #f8e6bd99;border-radius:26px;background:linear-gradient(160deg,#102956ed,#050e29f2);box-shadow:0 0 35px #a9c8ff22}
 .crown{font-size:42px;color:#f8e6bd}.eyebrow{font:11px Arial;letter-spacing:3px;text-transform:uppercase;color:#e9d9bc;margin:8px}
 .age{font-size:clamp(100px,25vw,140px);line-height:.9;color:#fff1d8;text-shadow:0 0 15px white,0 0 30px #e6c58a}.years{font-size:32px;font-style:italic;margin:0;color:#f7e9d1}
-h1{font-family:"Great Vibes","Brush Script MT",cursive;font-size:clamp(76px,18vw,104px);font-weight:400;font-style:normal;line-height:1.05;letter-spacing:.5px;margin:0 0 12px;color:#fff2dc;text-shadow:0 0 3px #fff,0 0 14px #f8e6bd,0 0 30px #f8e6bd88;position:relative}
-h1:before,h1:after{content:"✧";font-family:Georgia,serif;font-size:22px;color:#f8e6bd;vertical-align:middle;text-shadow:0 0 12px #fff}
-h1:before{margin-right:12px}h1:after{margin-left:12px}
+h1{font-family:"Great Vibes","Snell Roundhand","Apple Chancery",cursive;font-size:clamp(92px,23vw,132px);font-weight:400;font-style:normal;line-height:1.08;letter-spacing:0;margin:0 0 18px;color:#fff8e9;text-shadow:0 2px 0 #bca77e,0 0 5px #fff,0 0 18px #f8e6bd,0 0 38px #f8e6bd;position:relative}
+h1:before,h1:after{content:"✧";font-family:Georgia,serif;font-size:24px;color:#f8e6bd;vertical-align:middle;text-shadow:0 0 14px #fff,0 0 22px #f8e6bd}
+h1:before{margin-right:9px}h1:after{margin-left:9px}
+.name-flourish{font:26px Georgia,serif;letter-spacing:12px;color:#f8e6bd;text-shadow:0 0 12px #fff,0 0 24px #f8e6bd;margin:-12px 0 20px}
+.starfield{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:-0}
+.spark{position:absolute;color:#fff4d9;text-shadow:0 0 7px #fff,0 0 17px #f8e6bd;animation:twinkle 2.4s ease-in-out infinite}
+.spark:nth-child(1){top:5%;left:8%;font-size:26px}.spark:nth-child(2){top:11%;right:9%;font-size:19px;animation-delay:.8s}.spark:nth-child(3){top:31%;left:5%;font-size:17px;animation-delay:1.2s}.spark:nth-child(4){top:39%;right:6%;font-size:25px;animation-delay:.4s}.spark:nth-child(5){top:61%;left:9%;font-size:18px;animation-delay:1.5s}.spark:nth-child(6){top:72%;right:8%;font-size:22px;animation-delay:.7s}.spark:nth-child(7){bottom:7%;left:18%;font-size:16px;animation-delay:1s}.spark:nth-child(8){bottom:5%;right:19%;font-size:18px;animation-delay:1.7s}
 .intro{font-size:18px;line-height:1.55;max-width:410px;margin:12px auto 20px}.star{color:#f8e6bd;font-size:24px;margin:18px}
 .details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.detail{padding:12px 8px;border-top:1px solid #f8e6bd66;border-bottom:1px solid #f8e6bd33;line-height:1.5}.detail b{display:block;color:#f8e6bd;font:11px Arial;letter-spacing:1.5px;margin-bottom:7px}
 .time{display:inline-block;margin:14px auto;padding:12px 24px;border:1px solid #f8e6bd;border-radius:40px;font-size:22px;box-shadow:0 0 18px #f8e6bd22}
@@ -31,8 +35,9 @@ input{width:100%;padding:14px;border-radius:12px;border:2px solid #d8c69f;backgr
 @media(max-width:390px){main{padding:28px 15px}.intro{font-size:16px}.unit{min-width:55px}}
 </style></head>
 <body><main>
+<div class="starfield" aria-hidden="true"><span class="spark">✦</span><span class="spark">✧</span><span class="spark">✦</span><span class="spark">✧</span><span class="spark">✦</span><span class="spark">✧</span><span class="spark">✦</span><span class="spark">✧</span></div>
 <div class="crown">♕</div><div class="eyebrow">Uma noite para guardar no coração</div>
-<div class="age">15</div><div class="years">anos</div><h1>Mariana</h1>
+<div class="age">15</div><div class="years">anos</div><h1>Mariana</h1><div class="name-flourish">✧ ❧ ✧</div>
 <p class="intro">Você está convidado(a) para celebrar comigo um momento muito especial! Será uma alegria imensa ter você ao meu lado nessa fase tão importante da minha vida.</p>
 <div class="star">✦　✧　☆　✧　✦</div>
 <div class="details">
